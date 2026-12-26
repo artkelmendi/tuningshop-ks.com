@@ -1,0 +1,34 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1faxx0qzkk987.js"
+4:"/_next/static/chunks/0v5tibc44npho.js"
+5:"/_next/static/chunks/3uqdewb33za0p.js"
+6:"/_next/static/chunks/22nz_jzpy8ivv.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/_next/static/chunks/0p5ks3wb8ux5m.js"
+e:I[16440,["$3","$4","$5","$6","$d"],"SplitReveal"]
+f:I[7761,["$3","$4","$5","$6","$d"],"T"]
+10:I[16440,["$3","$4","$5","$6","$d"],"Reveal"]
+11:I[16306,["$3","$4","$5","$6","$d"],"default"]
+12:I[28641,["$3","$4","$5","$6","$d"],"default"]
+13:I[63088,["$3","$4","$5","$6","$d"],"default"]
+14:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5","$6"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5","$6"],"$1a"]
+1c:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"data-tone":"light","className":"bg-paper pt-[calc(var(--nav-h)+clamp(32px,5vw,72px))] pb-12 md:pb-20","children":["$","div",null,{"className":"wrap grid items-end gap-5 lg:grid-cols-12 lg:gap-8","children":[["$","$Le",null,{"as":"h1","immediate":true,"delay":0.05,"className":"display text-[clamp(34px,4.2vw,62px)] text-balance lg:col-span-7","children":[["$","$Lf",null,{"children":"Nga pyetja"}]," ",["$","em",null,{"className":"em","children":["$","$Lf",null,{"children":"te dera."}]}]]}],["$","$L10",null,{"immediate":true,"delay":0.2,"className":"lg:col-span-5 lg:pb-2","children":["$","p",null,{"className":"max-w-[32rem] text-[15.5px] leading-relaxed text-fg-2 md:text-[16.5px] lg:ml-auto","children":["$","$Lf",null,{"children":"Të sugjerojmë pjesën e duhur, kontrollojmë që i përshtatet makinës dhe ta dërgojmë deri te dera."}]}]}]]}]}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{"title":["Ke një ide","për makinën?"]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0p5ks3wb8ux5m.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$b"}}]]
+1:[["children",{"s":"sherbimet","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d0c0b"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shërbimet · Tuning Shop"}],["$","meta","1",{"name":"description","content":"Të sugjerojmë pjesën e duhur, kontrollojmë përputhjen me makinën, sjellim pjesë me porosi dhe i dërgojmë në Kosovë, Shqipëri dhe Maqedoni të Veriut."}],["$","meta","2",{"name":"application-name","content":"Tuning Shop"}],["$","meta","3",{"name":"keywords","content":"tuning shop,tuning Kosovë,pjesë tuning,auto dekor,parakolp,body kit,front lip,difuzor,susta sportive,BMW M-Tech,Golf GTI parakolp,Audi RS,Mercedes AMG,tuning Prishtinë"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","6",{"rel":"canonical","href":"https://tuningshop-ks.com/sherbimet/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Shërbimet · Tuning Shop"}],["$","meta","9",{"property":"og:description","content":"Të sugjerojmë pjesën e duhur, kontrollojmë përputhjen me makinën, sjellim pjesë me porosi dhe i dërgojmë në Kosovë, Shqipëri dhe Maqedoni të Veriut."}],["$","meta","10",{"property":"og:url","content":"https://tuningshop-ks.com/sherbimet/"}],["$","meta","11",{"property":"og:site_name","content":"Tuning Shop"}],["$","meta","12",{"property":"og:locale","content":"sq_AL"}],["$","meta","13",{"property":"og:image","content":"https://tuningshop-ks.com/og.jpg"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Shërbimet · Tuning Shop"}],["$","meta","17",{"name":"twitter:description","content":"Të sugjerojmë pjesën e duhur, kontrollojmë përputhjen me makinën, sjellim pjesë me porosi dhe i dërgojmë në Kosovë, Shqipëri dhe Maqedoni të Veriut."}],["$","meta","18",{"name":"twitter:image","content":"https://tuningshop-ks.com/og.jpg"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.3l6nmsmpftabt.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$b"}},"u":"$@1e","b":"f77KO0pHmJKAG1HaR1oY-"}
+16:null
+1e:true
+b:300
+b:C
+9:"$undefined"
+1d:"$undefined"
+17:"$undefined"

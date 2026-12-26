@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1faxx0qzkk987.js"
+4:"/_next/static/chunks/0v5tibc44npho.js"
+5:"/_next/static/chunks/3uqdewb33za0p.js"
+6:"/_next/static/chunks/22nz_jzpy8ivv.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/_next/static/chunks/0qctme_9mw3qs.js"
+e:I[16440,["$3","$4","$5","$6","$d"],"SplitReveal"]
+f:I[7761,["$3","$4","$5","$6","$d"],"T"]
+10:I[16440,["$3","$4","$5","$6","$d"],"Reveal"]
+11:I[69365,["$3","$4","$5","$6","$d"],"default"]
+12:I[63088,["$3","$4","$5","$6","$d"],"default"]
+13:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3","$4","$5","$6"],"$19"]
+1b:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"data-tone":"light","className":"bg-paper pt-[calc(var(--nav-h)+clamp(32px,5vw,72px))] pb-9 md:pb-14","children":["$","div",null,{"className":"wrap grid items-end gap-5 lg:grid-cols-12 lg:gap-8","children":[["$","$Le",null,{"as":"h1","immediate":true,"delay":0.05,"className":"display text-[clamp(34px,4.2vw,62px)] text-balance lg:col-span-7","children":[["$","$Lf",null,{"children":"Ide për"}]," ",["$","em",null,{"className":"em","children":["$","$Lf",null,{"children":"makinën tënde."}]}]]}],["$","$L10",null,{"immediate":true,"delay":0.2,"className":"lg:col-span-5 lg:pb-2","children":["$","p",null,{"className":"max-w-[32rem] text-[15.5px] leading-relaxed text-fg-2 md:text-[16.5px] lg:ml-auto","children":["$","$Lf",null,{"children":"Si duken front lip-at, parakolpat, body kit-et dhe ulja kur bashkohen. Zgjidh një pamje dhe na shkruaj: të tregojmë çfarë duhet për makinën tënde."}]}]}]]}]}],["$","$L11",null,{}],["$","$L12",null,{"title":["E pe pamjen","që të pëlqen?"]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0qctme_9mw3qs.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+1:[["children",{"s":"galeria","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d0c0b"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Galeria · Tuning Shop"}],["$","meta","1",{"name":"description","content":"Ide për makinën tënde: front lip, parakolpa, body kit dhe ulje sportive në BMW dhe Volkswagen."}],["$","meta","2",{"name":"application-name","content":"Tuning Shop"}],["$","meta","3",{"name":"keywords","content":"tuning shop,tuning Kosovë,pjesë tuning,auto dekor,parakolp,body kit,front lip,difuzor,susta sportive,BMW M-Tech,Golf GTI parakolp,Audi RS,Mercedes AMG,tuning Prishtinë"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","6",{"rel":"canonical","href":"https://tuningshop-ks.com/galeria/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Galeria · Tuning Shop"}],["$","meta","9",{"property":"og:description","content":"Ide për makinën tënde: front lip, parakolpa, body kit dhe ulje sportive në BMW dhe Volkswagen."}],["$","meta","10",{"property":"og:url","content":"https://tuningshop-ks.com/galeria/"}],["$","meta","11",{"property":"og:site_name","content":"Tuning Shop"}],["$","meta","12",{"property":"og:locale","content":"sq_AL"}],["$","meta","13",{"property":"og:image","content":"https://tuningshop-ks.com/og.jpg"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Galeria · Tuning Shop"}],["$","meta","17",{"name":"twitter:description","content":"Ide për makinën tënde: front lip, parakolpa, body kit dhe ulje sportive në BMW dhe Volkswagen."}],["$","meta","18",{"name":"twitter:image","content":"https://tuningshop-ks.com/og.jpg"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.3l6nmsmpftabt.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$b"}},"u":"$@1d","b":"f77KO0pHmJKAG1HaR1oY-"}
+15:null
+1d:true
+b:300
+b:C
+9:"$undefined"
+1c:"$undefined"
+16:"$undefined"

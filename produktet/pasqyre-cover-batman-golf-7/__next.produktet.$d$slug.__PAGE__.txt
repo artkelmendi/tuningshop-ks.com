@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1faxx0qzkk987.js"
+4:"/_next/static/chunks/0v5tibc44npho.js"
+5:"/_next/static/chunks/3uqdewb33za0p.js"
+6:"/_next/static/chunks/22nz_jzpy8ivv.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:"/_next/static/chunks/2b0_g9ag1ml-r.js"
+10:I[30754,["$3","$4","$5","$6","$f"],"default"]
+11:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+19:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"@id\":\"https://tuningshop-ks.com/produktet/pasqyre-cover-batman-golf-7/#product\",\"name\":\"Pasqyre Cover Batman Golf 7\",\"description\":\"Pasqyre Cover Batman Golf 7 për Volkswagen Golf 7 (2013–2020). Para se ta dërgojmë, e kontrollojmë që përputhet me versionin e makinës tënde.\",\"sku\":\"pasqyre-cover-batman-golf-7\",\"image\":[\"https://kihigefvuwwhpwealzmt.supabase.co/storage/v1/object/public/products/produkt-mxusjsywmh5.webp\"],\"brand\":{\"@type\":\"Brand\",\"name\":\"Tuning Shop\"},\"category\":\"Pjes te Ndara\",\"isAccessoryOrSparePartFor\":{\"@type\":\"Car\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Volkswagen\"},\"model\":\"Golf 7\"},\"offers\":{\"@type\":\"Offer\",\"url\":\"https://tuningshop-ks.com/produktet/pasqyre-cover-batman-golf-7/\",\"price\":\"20.00\",\"priceCurrency\":\"EUR\",\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@id\":\"https://tuningshop-ks.com/#store\"}}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Kryefaqja\",\"item\":\"https://tuningshop-ks.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Produktet\",\"item\":\"https://tuningshop-ks.com/produktet/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Pjes te Ndara\",\"item\":\"https://tuningshop-ks.com/produktet/?kategoria=pjes-te-ndara\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Pasqyre Cover Batman Golf 7\",\"item\":\"https://tuningshop-ks.com/produktet/pasqyre-cover-batman-golf-7/\"}]}"}}],["$","$L10",null,{"slug":"pasqyre-cover-batman-golf-7"}]],[["$","script","script-0",{"src":"/_next/static/chunks/2b0_g9ag1ml-r.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"pasqyre-cover-batman-golf-7","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"produktet","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d0c0b"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pasqyre Cover Batman Golf 7 · Tuning Shop"}],["$","meta","1",{"name":"description","content":"20.00 € · Pasqyre Cover Batman Golf 7 për Volkswagen Golf 7 (2013–2020). Para se ta dërgojmë, e kontrollojmë që përputhet me versionin e makinës tënde."}],["$","meta","2",{"name":"application-name","content":"Tuning Shop"}],["$","meta","3",{"name":"keywords","content":"tuning shop,tuning Kosovë,pjesë tuning,auto dekor,parakolp,body kit,front lip,difuzor,susta sportive,BMW M-Tech,Golf GTI parakolp,Audi RS,Mercedes AMG,tuning Prishtinë"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","6",{"rel":"canonical","href":"https://tuningshop-ks.com/produktet/pasqyre-cover-batman-golf-7/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Pasqyre Cover Batman Golf 7 · Tuning Shop"}],["$","meta","9",{"property":"og:description","content":"20.00 € · Pasqyre Cover Batman Golf 7 për Volkswagen Golf 7 (2013–2020). Para se ta dërgojmë, e kontrollojmë që përputhet me versionin e makinës tënde."}],["$","meta","10",{"property":"og:url","content":"https://tuningshop-ks.com/produktet/pasqyre-cover-batman-golf-7/"}],["$","meta","11",{"property":"og:site_name","content":"Tuning Shop"}],["$","meta","12",{"property":"og:locale","content":"sq_AL"}],["$","meta","13",{"property":"og:image","content":"https://kihigefvuwwhpwealzmt.supabase.co/storage/v1/object/public/products/produkt-mxusjsywmh5.webp"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Pasqyre Cover Batman Golf 7 · Tuning Shop"}],["$","meta","17",{"name":"twitter:description","content":"20.00 € · Pasqyre Cover Batman Golf 7 për Volkswagen Golf 7 (2013–2020). Para se ta dërgojmë, e kontrollojmë që përputhet me versionin e makinës tënde."}],["$","meta","18",{"name":"twitter:image","content":"https://kihigefvuwwhpwealzmt.supabase.co/storage/v1/object/public/products/produkt-mxusjsywmh5.webp"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.3l6nmsmpftabt.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$b"}},"u":"$@1b","b":"f77KO0pHmJKAG1HaR1oY-"}
+13:null
+1b:true
+b:300
+b:C
+d:"$undefined"
+9:"$undefined"
+1a:"$undefined"
+14:"$undefined"
