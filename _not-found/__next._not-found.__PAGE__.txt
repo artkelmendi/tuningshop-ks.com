@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0pyvg55kviccp.js"
+4:"/_next/static/chunks/43pczz93cig1p.js"
+5:"/_next/static/chunks/0v1cya7q-66e8.js"
+6:"/_next/static/chunks/2p_nntbjccfkv.js"
+7:"/_next/static/chunks/1rdjuiw6ntwlk.js"
+8:"/_next/static/chunks/1j3bdc9a-ex9k.js"
+9:I[39756,["$3","$4","$5","$6","$7","$8"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3gj4_xeh8uug6.js"
+10:I[38852,["$3","$4","$5","$6","$7","$8","$f"],"default"]
+11:I[7761,["$3","$4","$5","$6","$7","$8","$f"],"T"]
+12:I[22016,["$3","$4","$5","$6","$7","$8","$f"],""]
+13:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$3","$4","$5","$6","$7","$8"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3","$4","$5","$6","$7","$8"],"$19"]
+1b:I[27201,["$3","$4","$5","$6","$7","$8"],"IconMark"]
+c:X
+c:C
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L10",null,{"children":["$","section",null,{"className":"wrap grid min-h-[calc(var(--svh)*88)] content-center justify-items-start pt-[var(--nav-h)]","children":[["$","h1",null,{"className":"display h1","children":["$","$L11",null,{"children":"Kjo faqe nuk u gjet."}]}],["$","p",null,{"className":"mt-5 max-w-md text-[17px] leading-relaxed text-fg-2","children":["$","$L11",null,{"children":"Ndoshta lidhja është e vjetër ose produkti nuk është më në katalog."}]}],["$","div",null,{"className":"mt-9 flex flex-wrap gap-3","children":[["$","$L12",null,{"href":"/produktet/","className":"btn btn-red","children":[["$","$L11",null,{"children":"Shiko produktet"}]," ",["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.35,"strokeLinecap":"square","aria-hidden":true,"className":"go ","children":["$","path",null,{"d":"M4 12h15M13 6l6 6-6 6"}]}]]}],["$","$L12",null,{"href":"/","className":"btn btn-line","children":["$","$L11",null,{"children":"Kryefaqja"}]}]]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/3gj4_xeh8uug6.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$d"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tuning Shop — Pjesë tuning & auto dekor në Kosovë"}],["$","meta","1",{"name":"description","content":"Pjesë tuning për BMW, Volkswagen, Audi dhe Mercedes-Benz: parakolpa, body kit, front lip, difuzorë, drita dhe susta sportive. Dërgesa në Kosovë, Shqipëri dhe Maqedoni të Veriut, pagesa në dorëzim."}],["$","meta","2",{"name":"application-name","content":"Tuning Shop"}],["$","meta","3",{"name":"keywords","content":"tuning shop,tuning Kosovë,pjesë tuning,auto dekor,parakolp,body kit,front lip,difuzor,susta sportive,BMW M-Tech,Golf GTI parakolp,Audi RS,Mercedes AMG,tuning Prishtinë"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","6",{"rel":"canonical","href":"https://tuningshop-ks.com/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Tuning Shop — Pjesë tuning & auto dekor në Kosovë"}],["$","meta","9",{"property":"og:description","content":"Pjesë tuning për BMW, Volkswagen, Audi dhe Mercedes-Benz: parakolpa, body kit, front lip, difuzorë, drita dhe susta sportive. Dërgesa në Kosovë, Shqipëri dhe Maqedoni të Veriut, pagesa në dorëzim."}],["$","meta","10",{"property":"og:url","content":"https://tuningshop-ks.com/"}],["$","meta","11",{"property":"og:site_name","content":"Tuning Shop"}],["$","meta","12",{"property":"og:locale","content":"sq_AL"}],["$","meta","13",{"property":"og:image","content":"https://tuningshop-ks.com/og.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Tuning Shop — pjesë tuning për BMW, VW, Audi dhe Mercedes-Benz"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Tuning Shop — Pjesë tuning & auto dekor në Kosovë"}],["$","meta","20",{"name":"twitter:description","content":"Pjesë tuning për BMW, Volkswagen, Audi dhe Mercedes-Benz: parakolpa, body kit, front lip, difuzorë, drita dhe susta sportive. Dërgesa në Kosovë, Shqipëri dhe Maqedoni të Veriut, pagesa në dorëzim."}],["$","meta","21",{"name":"twitter:image","content":"https://tuningshop-ks.com/og.jpg"}],["$","link","22",{"rel":"icon","href":"/icon.svg?icon.3l6nmsmpftabt.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$d"}},"u":"$@1d","b":"HrpCFT3_0E7thHSnp6TuT"}
+15:null
+1d:true
+d:300
+d:C
+b:"$undefined"
+1c:"$undefined"
+16:"$undefined"

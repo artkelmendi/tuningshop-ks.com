@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/355d6fvf__g23.css","style"]
+:HL["/_next/static/media/408869cf0d25d9f9-s.p.2svk7cnw5x6df.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/bcca9d8f99fc8264-s.p.17thoc14mwfyx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d3f2a531bad36b64-s.p.1a1v4mf6w6u9x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"parakolp-bmw-e30-m-tech-2","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"produktet","h":262208,"c":"$Q2"}]]
+0:{"b":"HrpCFT3_0E7thHSnp6TuT","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
